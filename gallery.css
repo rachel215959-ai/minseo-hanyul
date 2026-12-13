@@ -32,14 +32,6 @@ body {
   border-radius: clamp(12px, 1.25vw, 20px);
   background: #f6f7f7;
 }
-.cover-pending {
-  display: grid;
-  place-items: center;
-  border: 1px solid #e3e7e4;
-  color: #52605a;
-  font-size: 1rem;
-  font-weight: 500;
-}
 .caption {
   display: block; padding-top: 14px; font-size: clamp(1.06rem, 1.47vw, 1.43rem);
   line-height: 1.5; font-weight: 500; letter-spacing: -.034em;
