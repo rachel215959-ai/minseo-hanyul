@@ -22,7 +22,7 @@ body {
 }
 .cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(18px, 2.45vw, 38px);
 }
 .card { display: block; min-width: 0; color: inherit; text-decoration: none; border-radius: 15px; }
@@ -32,16 +32,28 @@ body {
   border-radius: clamp(12px, 1.25vw, 20px);
   background: #f6f7f7;
 }
+.cover-pending {
+  display: grid;
+  place-items: center;
+  border: 1px solid #e3e7e4;
+  color: #52605a;
+  font-size: 1rem;
+  font-weight: 500;
+}
 .caption {
   display: block; padding-top: 14px; font-size: clamp(1.06rem, 1.47vw, 1.43rem);
   line-height: 1.5; font-weight: 500; letter-spacing: -.034em;
+  word-break: keep-all; overflow-wrap: anywhere;
 }
 .card:focus-visible, .back:focus-visible { outline: 2px solid #2b6579; outline-offset: 6px; }
 @media (hover: hover) {
-  .card:hover .caption { text-decoration: underline; text-underline-offset: .22em; }
+  a.card:hover .caption { text-decoration: underline; text-underline-offset: .22em; }
+}
+@media (max-width: 1023px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
-  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 16px; }
+  .cards { gap: 26px 16px; }
   .caption { padding-top: 10px; }
 }
 @media (max-width: 319px) { .cards { grid-template-columns: 1fr; } }
